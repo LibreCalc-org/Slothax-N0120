@@ -25,7 +25,7 @@ interface SlotData {
 }
 
 const NUMWORKS_PUBKEY = '48bdfc8bf3a67e1a1795b4de0db30133bdd02138109dcccd193486d27dedcd5e'
-const MAX_SUPPORTED_VERSION = [26, 4, 0]
+const MAX_SUPPORTED_VERSION = [26, 3, 0]
 const iconUrl = withBase('/icon.png')
 const SLOT_URLS: Record<SlotId, string> = { A: slotAUrl, B: slotBUrl }
 
