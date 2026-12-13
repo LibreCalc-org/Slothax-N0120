@@ -8,9 +8,9 @@ COPY overwrite_bootloader/ .
 
 ARG LIBRECALC_TAG=latest
 RUN if [ "$LIBRECALC_TAG" = latest ]; then \
-        base="https://github.com/NumCrack/LibreCalc/releases/latest/download"; \
+        base="https://github.com/LibreCalc-org/OS/releases/latest/download"; \
     else \
-        base="https://github.com/NumCrack/LibreCalc/releases/download/$LIBRECALC_TAG"; \
+        base="https://github.com/LibreCalc-org/OS/releases/download/$LIBRECALC_TAG"; \
     fi \
     && curl -fsSL -o librecalc-bootloader.dfu "$base/librecalc-bootloader.dfu"
 

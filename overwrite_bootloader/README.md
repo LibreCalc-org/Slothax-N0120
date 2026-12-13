@@ -37,7 +37,7 @@ When booted with full privileges:
 * **`dfu-util`:** Installed on your host machine.
 * **`python3`:** Used by the build to extract the bootloader binary from the DFU container.
 * **WireHax:** Compiled in release mode (`cargo build --release` in the project root).
-* **Target Bootloader DFU:** You must supply your own bootloader DFU file (e.g. dumped from your calculator, an extracted stock bootloader, or a custom bootloader like LibreCalc). NumCrack does not distribute proprietary NumWorks binaries.
+* **Target Bootloader DFU:** You must supply your own bootloader DFU file (e.g. dumped from your calculator, an extracted stock bootloader, or a custom bootloader like LibreCalc). LibreCalc does not distribute proprietary NumWorks binaries.
 
 ---
 

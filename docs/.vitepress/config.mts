@@ -12,7 +12,7 @@ export default defineConfig({
     logo: '/icon.png',
     socialLinks: [
       { icon: 'discord', link: 'https://discord.gg/D8dKsYvVSR' },
-      { icon: 'github', link: 'https://github.com/NumCrack/Slothax-N0120' },
+      { icon: 'github', link: 'https://github.com/LibreCalc-org/Slothax-N0120' },
     ],
   },
 })
