@@ -29,7 +29,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PAYLOAD_TAG: ${{ github.event.client_payload.tag }}
         run: |
-          tag="${PAYLOAD_TAG:-$(gh release view --repo LibreCalc/OS --json tagName -q .tagName)}"
+          tag="${PAYLOAD_TAG:-$(gh release view --repo LibreCalc-org/OS --json tagName -q .tagName)}"
           if ! [[ "$tag" =~ ^[A-Za-z0-9._-]+$ ]]; then
             echo "::error::Invalid LibreCalc tag: '$tag'"
             exit 1
