@@ -4,7 +4,7 @@
 
 ::: warning ⚠️ Read before flashing
 1. Flashing this bootloader modifies your calculator, may void its warranty, and can **leave it BRICKED** if you follow the steps wrongly, or flash bad/invalid firmware to the boot sector. Only proceed if you have experience with firmware flashing, device modification and recovery. Join our [Discord server](https://discord.gg/D8dKsYvVSR) if you need help or want to ask questions.
-2. Slothax only works up to and including version 26.4.0. If your calculator is on any higher version, check out the
+2. Slothax only works up to and including version 26.3.0. If your calculator is on any higher version, check out the
 [NumCrack profile](https://github.com/NumCrack/) for potential newer bootloader flashers.
 :::
 
