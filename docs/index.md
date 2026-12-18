@@ -23,7 +23,7 @@ Never flash your calculator with NumWorks' recovery tools at https://my.numworks
 ::: warning ⚠️ Slot layout after flashing
 **Slot A and B are now both corrupted.** Don't try to boot them!
 
-To install custom firmware, go to the [LibreHax flasher](https://librehax.andrei1010.dev/) and follow **steps 4 and 5** only.
+To install slot A and B with working firmware, go to the [Firmware Flasher](https://librecalc.nl/flasher/firmware) and follow the steps there.
 :::
 
 ## Troubleshooting
